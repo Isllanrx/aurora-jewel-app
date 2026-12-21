@@ -1,5 +1,7 @@
 # Aurora Jewelry App
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Mobile application for a luxury jewelry store built with **Expo SDK 54 + React Native 0.76**, integrated with Supabase and supporting PT / EN / ES.
 
 **Academic Project — 2nd Term | Mobile Development**
